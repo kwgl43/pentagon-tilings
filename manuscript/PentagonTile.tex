@@ -21,6 +21,7 @@ segment brace/.style={decorate, decoration={brace, mirror, amplitude=3pt}}
 
 % Citations and hyperlinks; load cleveref after hyperref.
 \usepackage[numbers, sort&compress, nonamebreak, longnamesfirst]{natbib}
+\usepackage{xurl}
 \usepackage[
 backref=page,
 colorlinks=true,
@@ -31,6 +32,7 @@ urlcolor=cyan!45!black
 \usepackage{aliascnt}
 \usepackage[capitalise, nameinlink]{cleveref}
 \renewcommand{\bibfont}{\small}
+\providecommand{\doi}[1]{\href{https://doi.org/#1}{DOI}}
 
 % Page layout and shared list spacing.
 \setlength{\parskip}{8pt}
@@ -170,6 +172,7 @@ urlcolor=cyan!45!black
 
 
 \begin{document}
+\shortcites{chung,iron,hat}
 \begin{abstract}
 We give a proof by hand that every strictly convex pentagon that tiles the plane belongs to one of the fifteen known families. The tiling may contain reflected copies, partial side contacts, and arbitrarily long straight interfaces. We count the points where a tile side runs past a corner of a neighboring tile. Each such point accounts for two incidences, divided between contacts of unequal lengths and links to neighboring subdivisions. The identity bounds the frequency of consecutive subdivisions. Across a full side match we can also transfer restrictions on angles from one endpoint to the other. For a possible exception with exactly one right angle we obtain eleven angle multisets. With neither a right angle nor a supplementary pair we obtain three. Comparing the lengths on the two sides of a straight interface resolves the remaining cases.
 \end{abstract}
@@ -6379,143 +6382,7 @@ This disposes of the last order and completes the edge-to-edge argument.
 
 
 
-\begin{thebibliography}{99}
-
-\bibitem[Bagina(2004)]{bagina04}
-O. Bagina,
-\href{https://doi.org/10.1016/j.jcta.2003.11.002}{\emph{Tiling the plane with congruent equilateral convex pentagons}},
-J. Combin. Theory Ser. A \textbf{105} (2004), 221--232.
-
-\bibitem[Bagina(2011)]{bagina11}
-O.G. Bagina,
-\emph{Mozaiki iz vypuklykh pyatiugol'nikov} [Tilings by convex pentagons],
-Vestnik Kemerovskogo Gosudarstvennogo Universiteta
-\textbf{4(48)} (2011), 63--73 (in Russian).
-
-\bibitem[Bagina(2012)]{bagina}
-O.G. Bagina,
-\href{https://www.mathnet.ru/eng/semr381}{\emph{Convex pentagons which tile the plane (types: 11112, 11122)}},
-Sib. Elektron. Mat. Izv. \textbf{9} (2012), 478--530 (in Russian).
-
-\bibitem[Bagina(2013)]{bagina13}
-O.G. Bagina,
-\href{https://fizmathim.com/mozaiki-iz-vypuklyh-pyatiugolnikov}{\emph{Mozaiki iz vypuklykh pyatiugol'nikov}} [Tilings by convex pentagons],
-Candidate of Sciences dissertation abstract, Kemerovo, 2013 (in Russian).
-
-\bibitem[Chung et~al.(2012)]{chung}
-P.N. Chung, M.A. Fernandez, Y. Li, M. Mara, F. Morgan, I. Rosa Plata,
-N. Shah, L. Sordo Vieira, and E. Wikner,
-\href{https://doi.org/10.1090/noti838}{\emph{Isoperimetric pentagonal tilings}},
-Notices Amer. Math. Soc. \textbf{59} (2012), 632--640.
-
-\bibitem[Gardner(1975)]{gardner}
-M. Gardner,
-\href{https://doi.org/10.1038/scientificamerican0775-112}{\emph{Mathematical games: On tessellating the plane with convex polygon tiles}},
-Scientific American \textbf{233} (1975), no.~1, 112--119.
-
-\bibitem[Gr\"unbaum and Shephard(1987)]{gs}
-B. Gr\"unbaum and G.C. Shephard,
-\emph{Tilings and Patterns},
-W.H. Freeman, New York, 1987.
-
-\bibitem[Hales(2017)]{hales}
-T.C. Hales,
-\href{https://github.com/flyspeck/publications-of-thomas-hales/blob/master/projects_discrete_geom/rao-pentagon-tilings/rao-convex-pentagon.m}{\texttt{rao-convex-pentagon.m}},
-Mathematica source file and introductory note, 2017.
-
-\bibitem[Hirschhorn and Hunt(1985)]{hunt}
-M.D. Hirschhorn and D.C. Hunt,
-\href{https://doi.org/10.1016/0097-3165(85)90078-0}{\emph{Equilateral convex pentagons which tile the plane}},
-J. Combin. Theory Ser. A \textbf{39} (1985), 1--18.
-
-\bibitem[Kershner(1968)]{kershner}
-R.B. Kershner,
-\href{https://doi.org/10.2307/2314332}{\emph{On paving the plane}},
-Amer. Math. Monthly \textbf{75} (1968), 839--844.
-
-\bibitem[Klaassen(2025)]{klaassen}
-B. Klaassen,
-\href{https://www.heldermann-verlag.de/jgg/jgg29/j29h2klaa.pdf}{\emph{Old problem revisited: Which equilateral convex polygons tile the plane?}}
-J. Geom. Graph. \textbf{29} (2025), 161--171.
-
-\bibitem[Lehmer(1933)]{lehmer}
-D.H. Lehmer,
-\href{https://doi.org/10.2307/2301023}{\emph{A note on trigonometric algebraic numbers}},
-Amer. Math. Monthly \textbf{40} (1933), 165--166.
-
-\bibitem[Mann et~al.(2018)Mann, McLoud-Mann, and Von Derau]{mann}
-C. Mann, J. McLoud-Mann, and D. Von Derau,
-\href{https://doi.org/10.1007/s10711-017-0270-9}{\emph{Convex pentagons that admit $i$-block transitive tilings}},
-Geom. Dedicata \textbf{194} (2018), 141--167.
-Section, table, and figure references follow \href{https://arxiv.org/abs/1510.01186}{arXiv:1510.01186}.
-
-\bibitem[Poonen and Rubinstein(1998)]{pr}
-B. Poonen and M. Rubinstein,
-\href{https://doi.org/10.1137/S0895480195281246}{\emph{The number of intersection points made by the diagonals of a regular polygon}},
-SIAM J. Discrete Math. \textbf{11} (1998), 135--156.
-
-\bibitem[Rao(2017)]{rao}
-M. Rao,
-\emph{Exhaustive search of convex pentagons which tile the plane},
-\href{https://arxiv.org/abs/1708.00274}{arXiv:1708.00274}, 2017.
-
-\bibitem[Reinhardt(1918)]{reinhardt}
-K. Reinhardt,
-\href{https://gdz.sub.uni-goettingen.de/id/PPN316479497}{\emph{\"Uber die Zerlegung der Ebene in Polygone}},
-doctoral dissertation, Universit\"at Frankfurt am Main,
-R. Noske, Borna and Leipzig, 1918.
-
-\bibitem[Ressouche et~al.(2009)]{iron}
-E. Ressouche, V. Simonet, B. Canals, M. Gospodinov, and V. Skumryev,
-\href{https://doi.org/10.1103/PhysRevLett.103.267204}{\emph{Magnetic frustration in an iron-based Cairo pentagonal lattice}},
-Phys. Rev. Lett. \textbf{103} (2009), 267204.
-
-\bibitem[Schattschneider(1978)]{schatt}
-D. Schattschneider,
-\href{https://www.jstor.org/stable/2689644}{\emph{Tiling the plane with congruent pentagons}},
-Math. Mag. \textbf{51} (1978), 29--44.
-
-\bibitem[Schattschneider(2018a)]{maafloor}
-D. Schattschneider,
-\href{https://doi.org/10.1080/17513472.2018.1453740}{\emph{Marjorie Rice and the MAA tiling}},
-J. Math. Arts \textbf{12} (2018), 114--127.
-
-\bibitem[Schattschneider(2018b)]{ricehistory}
-D. Schattschneider,
-\href{https://archive.bridgesmathart.org/2018/bridges2018-1.pdf}{\emph{Marjorie Rice and her pentagonal tilings}},
-in \emph{Proceedings of Bridges 2018: Mathematics, Art, Music, Architecture, Education, Culture},
-Tessellations Publishing, Phoenix, AZ, 2018, 1--2.
-
-\bibitem[Smith et~al.(2024)]{hat}
-D. Smith, J.S. Myers, C.S. Kaplan, and C. Goodman-Strauss,
-\href{https://doi.org/10.5070/C64163843}{\emph{An aperiodic monotile}},
-Comb. Theory \textbf{4} (2024), no.~1, Paper No.~6, 91~pp.
-
-\bibitem[Stein(1985)]{stein}
-R. Stein,
-\href{https://www.jstor.org/stable/2690183}{\emph{A new pentagon tiler}},
-Math. Mag. \textbf{58} (1985), 308.
-
-\bibitem[Sugimoto(2015)]{sugEE}
-T. Sugimoto,
-\emph{Tiling problem: Convex pentagons for edge-to-edge monohedral tiling and convex polygons for aperiodic tiling},
-\href{https://arxiv.org/abs/1508.01864}{arXiv:1508.01864}, 2015.
-
-\bibitem[Sugimoto(2016)]{sugIII}
-T. Sugimoto,
-\href{https://doi.org/10.1007/s00373-015-1599-1}{\emph{Convex pentagons for edge-to-edge tiling III}},
-Graphs Combin. \textbf{32} (2016), 785--799.
-
-\bibitem[Sugimoto(2026)]{sugimoto}
-T. Sugimoto,
-\emph{Convex pentagonal monotiles in the 15 Type families},
-\href{https://arxiv.org/abs/2501.07090v2}{arXiv:2501.07090v2}, 2026.
-
-\bibitem[Wang(2011)]{wang}
-D.G.L. Wang,
-\emph{Determining all universal tilers},
-\href{https://arxiv.org/abs/1110.1715}{arXiv:1110.1715}, 2011.
-
-\end{thebibliography}
+\bibliographystyle{plainnat}
+\bibliography{PentagonTile}
 
 \end{document}
